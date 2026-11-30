@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://kazidesk.com/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url><loc>https://kazidesk.com/files/pdf</loc><priority>0.9</priority></url>
+  <url><loc>https://kazidesk.com/files/image-compressor</loc><priority>0.9</priority></url>
+  <url><loc>https://kazidesk.com/files/converters</loc><priority>0.9</priority></url>
+  <url><loc>https://kazidesk.com/files/batch-renamer</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/files/folder-organizer</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/files/duplicate-finder</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/capture/scanner</loc><priority>0.9</priority></url>
+  <url><loc>https://kazidesk.com/capture/ocr</loc><priority>0.9</priority></url>
+  <url><loc>https://kazidesk.com/capture/screen-recorder</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/capture/audio-recorder</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/capture/screenshot</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/planning/reminders</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/planning/focus-timer</loc><priority>0.9</priority></url>
+  <url><loc>https://kazidesk.com/planning/timetable</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/planning/exams</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/planning/backup</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/records/notes</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/records/gpa</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/records/vault</loc><priority>0.9</priority></url>
+  <url><loc>https://kazidesk.com/records/budget</loc><priority>0.9</priority></url>
+  <url><loc>https://kazidesk.com/records/doc-safe</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/precision/calculators</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/precision/units</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/precision/citations</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/precision/flashcards</loc><priority>0.8</priority></url>
+  <url><loc>https://kazidesk.com/precision/invoices</loc><priority>0.9</priority></url>
+  <url><loc>https://kazidesk.com/precision/kandle</loc><priority>0.9</priority></url>
+  <url><loc>https://kazidesk.com/settings</loc><priority>0.6</priority></url>
+</urlset>

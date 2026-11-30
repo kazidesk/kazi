@@ -1,0 +1,6 @@
+{
+  "name": "Kazi Desk",
+  "description": "An offline-first, 100% client-side productivity toolkit for files, planning, personal records, and precision utilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
